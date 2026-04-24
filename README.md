@@ -50,11 +50,13 @@ Projekt porównuje wydajność dwóch podejść do równoległego obliczania mno
 
 ---
 
-### Wnioski
-- `Parallel.For` jest minimalnie szybszy lub równie wydajny jak ręczne wątki
-- wraz ze wzrostem liczby wątków poprawa wydajności maleje (narzut synchronizacji)
-- dla małych macierzy overhead równoległości może dominować
+### Wniosek
 
+Zwiększanie liczby wątków poprawia wydajność tylko do pewnego momentu (około liczby rdzeni procesora). Po jego przekroczeniu dalszy wzrost liczby wątków nie daje już zauważalnych korzyści.
+
+Metoda `Parallel.For` działa szybciej niż ręczne zarządzanie wątkami (`Thread`), ponieważ lepiej wykorzystuje dostępne zasoby i ma mniejszy narzut zarządzania zadaniami.
+
+Przy większych rozmiarach danych różnice wydajności między podejściami stają się bardziej widoczne, ale nadal obowiązuje ograniczenie wynikające z możliwości sprzętu.
 ---
 
 ## 2. Przetwarzanie obrazów – GUI + równoległość
