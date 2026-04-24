@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "HqYsZ8DUG58=",
+  "success": true,
+  "projectFilePath": "/Users/patryk/RiderProjects/Lab3_NET/Lab3_NET/Lab3_NET.csproj",
+  "expectedPackageFiles": [
+    "/Users/patryk/.nuget/packages/avalonia/12.0.1/avalonia.12.0.1.nupkg.sha512",
+    "/Users/patryk/.nuget/packages/avalonia.buildservices/11.3.2/avalonia.buildservices.11.3.2.nupkg.sha512",
+    "/Users/patryk/.nuget/packages/avalonia.remote.protocol/12.0.1/avalonia.remote.protocol.12.0.1.nupkg.sha512",
+    "/Users/patryk/.nuget/packages/microcom.runtime/0.11.4/microcom.runtime.0.11.4.nupkg.sha512",
+    "/Users/patryk/.nuget/packages/system.drawing.common/11.0.0-preview.3.26207.106/system.drawing.common.11.0.0-preview.3.26207.106.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab3_NET", "Lab3_NET\Lab3_NET.csproj", "{4C5E5057-B336-4930-BCB4-F5872AE9141D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GUI", "GUI\GUI.csproj", "{233A429D-D0FC-4A9D-8991-40B0C92BD4CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C5E5057-B336-4930-BCB4-F5872AE9141D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C5E5057-B336-4930-BCB4-F5872AE9141D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C5E5057-B336-4930-BCB4-F5872AE9141D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C5E5057-B336-4930-BCB4-F5872AE9141D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{233A429D-D0FC-4A9D-8991-40B0C92BD4CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{233A429D-D0FC-4A9D-8991-40B0C92BD4CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{233A429D-D0FC-4A9D-8991-40B0C92BD4CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{233A429D-D0FC-4A9D-8991-40B0C92BD4CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

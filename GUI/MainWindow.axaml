@@ -1,0 +1,42 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="GUI.MainWindow"
+        Title="GUI">
+
+    <Grid Margin="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="1.2*"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" BorderBrush="Gray" BorderThickness="1" Margin="10">
+            <Image x:Name="MainImage" Stretch="Uniform"/>
+        </Border>
+
+        <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="15" Margin="20">
+            <Button Content="Load" Click="OnLoadClick" Width="140"/>
+            <Button Content="Process" Click="OnProcessClick" Width="140"/>
+        </StackPanel>
+
+        <UniformGrid Grid.Column="2" Rows="2" Columns="2" Margin="10">
+
+            <Border Margin="5" BorderBrush="Silver" BorderThickness="1">
+                <Image x:Name="Result1" Stretch="Uniform"/>
+            </Border>
+
+            <Border Margin="5" BorderBrush="Silver" BorderThickness="1">
+                <Image x:Name="Result2" Stretch="Uniform"/>
+            </Border>
+
+            <Border Margin="5" BorderBrush="Silver" BorderThickness="1">
+                <Image x:Name="Result3" Stretch="Uniform"/>
+            </Border>
+
+            <Border Margin="5" BorderBrush="Silver" BorderThickness="1">
+                <Image x:Name="Result4" Stretch="Uniform"/>
+            </Border>
+
+        </UniformGrid>
+    </Grid>
+</Window>
